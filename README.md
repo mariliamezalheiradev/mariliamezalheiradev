@@ -6,12 +6,6 @@
   <a href="#português">Português</a> | <a href="#english">English</a>
 </p>
 
-<p align="center">
-  <a href="https://mariliamezalheiradev.github.io/mariliamezalheiradev/">Portfólio / Portfolio</a> •
-  <a href="https://www.linkedin.com/in/mar%C3%ADlia-mezalheira/">LinkedIn</a> •
-  <a href="mailto:mariliagpedrosa@outlook.com">E-mail</a>
-</p>
-
 ---
 
 ## Português
